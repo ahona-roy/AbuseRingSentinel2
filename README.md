@@ -1,4 +1,4 @@
-# Abuse-Ring Sentinel 🛡️
+# Abuse-Ring Sentinel 
 ### Graph-Powered Multi-Entity Fraud Ring Detector & Auto-Responder for Razorpay
 
 Abuse-Ring Sentinel is an enterprise-grade defense system built to detect and neutralize organized fraud syndicates and abuse rings across Indian FinTech and E-commerce platforms.
